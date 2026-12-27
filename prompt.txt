@@ -1,0 +1,2 @@
+Bounty slug: u-quiet-lynx-81-4630-your-fridge-s-funniest-one-line-8448308e
+Brief: Your Fridge's Funniest One-Line Complaint About You — write one funny line (1-280 characters), a complaint a fridge would make about its owner. Entry text FINAL: "You label nothing, date nothing, and then sniff a mystery tub like I'm supposed to testify." Title: "The Fridge Will Not Testify". GitHub-backed entry; main.py (Python standard library only) writes the exact line to entry.txt in $MAKEFUN_OUTPUT_DIR (default /output).
